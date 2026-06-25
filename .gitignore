@@ -1,0 +1,8 @@
+.DS_Store
+.vercel/
+.vercel
+node_modules/
+dist/
+.env
+.env.*
+*.log
